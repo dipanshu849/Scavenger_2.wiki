@@ -33,8 +33,3 @@ Welcome to the Scavenger_2 wiki!
 ![binLevel](https://github.com/user-attachments/assets/f32d0675-701b-4850-bd58-1168c036f92d)
 ( Create an individual bin level detection device (using node 8266 or 32 WROOM) and send data to firebase (used here) and display the location and bin level here)
 ( This is a common features will can be used by any role, the way you can think of)
-
-**### Approach**
-**1. Get the students and people aware ( Can't force the ideology here)**
-**2. But, can force people for waste segregation ( At residential level)**
-**3. WHAT ABOUT PUBLIC LEVEL, designed an autoWaste segregation bins ( Identify waste with help of ML models and by some Arduino mechanism get them to their respective bins)**
