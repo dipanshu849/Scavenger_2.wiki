@@ -1,7 +1,8 @@
 Welcome to the Scavenger_2 wiki!
 
 Getting Started 
-![intro](https://github.com/user-attachments/assets/db045f22-bbfa-4f6c-955a-f9f8f8f37045)
+![intro](https://github.com/user-attachments/assets/742ef818-8f5f-41da-9060-fa522deb2ca3)
+
 
 ![welcomePage](https://github.com/user-attachments/assets/edf77b4a-d05f-468a-b0c1-a34b69ecaa8b)
 ![login](https://github.com/user-attachments/assets/8cca157e-3ebd-444d-95f3-c7ed83cfd551)
